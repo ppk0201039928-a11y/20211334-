@@ -1,0 +1,68 @@
+body {
+    text-align: center;
+    margin-top: 88px;
+    background-color: rgb(255, 255, 255);
+    font-size: 14px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  color: #000000;
+}
+
+h2 {
+ font-weight: 350;
+ font-size: medium;
+  
+}
+
+#uploadedImage {
+  max-width: 400px;
+           
+        }
+
+#bestResult {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 20px;
+  background: #fff3fb;
+  border: 2px solid #f0b7da;
+  font-size: 20px;
+  font-weight: 600;
+
+        }
+ 
+.box {
+  width: 500px;
+  background: rgb(209, 209, 209);
+  border-radius: 20px;
+  padding: 26px 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+
+input[type="file"]::file-selector-button{
+  background-color: #f0b7da;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#label-container {
+  margin-top: 15px;
+}
+
+#label-container div {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+
+
